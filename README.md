@@ -1,337 +1,420 @@
-
-```
-     ███╗   ███╗███████╗███████╗████████╗███████╗
-     ████╗ ████║██╔════╝██╔════╝╚══██╔══╝██╔════╝
-     ██╔████╔██║█████╗  █████╗     ██║   █████╗  
-     ██║╚██╔╝██║██╔══╝  ██╔══╝     ██║   ██╔══╝  
-     ██║ ╚═╝ ██║███████╗███████╗   ██║   ███████╗
-     ╚═╝     ╚═╝╚══════╝╚══════╝   ╚═╝   ╚══════╝
-```
-
+<!-- ANIMATED PROFILE HEADER -->
 <div align="center">
 
-# 🚀 **HARSHINI** 🚀
+```
+████████████████████████████████████████████████████████████
+█                                                          █
+█   ██╗  ██╗ █████╗ ██████╗ ███████╗██╗  ██╗██╗ ██╗██╗   █
+█   ██║  ██║██╔══██╗██╔══██╗██╔════╝██║  ██║██║ ██║██║   █
+█   ███████║███████║██████╔╝███████╗███████║██║ ██║██║   █
+█   ██╔══██║██╔══██║██╔══██╗╚════██║██╔══██║██║ ██║██║   █
+█   ██║  ██║██║  ██║██║  ██║███████║██║  ██║╚██████╔╝██║   █
+█   ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝ ╚═════╝ ╚═╝   █
+█                                                          █
+████████████████████████████████████████████████████████████
+```
 
-## *AI & Blockchain Engineer | Full-Stack Developer*
+### 🎯 AI & Blockchain Backend Engineer | Full-Stack Aspiring
+
+> 🌍 **Coimbatore/Dindigul, Tamil Nadu, India**  
+> 📚 **Artificial Intelligence & Data Science | CIT | CGPA 9.0**  
+> 💻 **Backend Intern @ ChainAim** *(since late 2025)*
 
 ---
 
-> ⚡ **LOADING PROFILE...** ⚡
->
-> ```
-> [████████████████████] 100%
-> ```
+> ⚡ **PROFILE ACTIVATION:** `[████████████████████] 100%` ⚡
 
 </div>
 
 ---
 
-## 🎬 **WELCOME TO MY DIGITAL PORTFOLIO**
+## 🔥 **LIVE EXPERIENCE TIMELINE** 
 
 <div align="center">
 
-### 📍 **LIVE STATUS**
+```
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃                  📅 CAREER EVOLUTION                  ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
 
-```
-🟢 ACTIVE DEVELOPER
-━━━━━━━━━━━━━━━━━━━━━━━
-⚙️  Backend Intern @ ChainAim
-🏆 National Hackathon Winner
-💡 Always Innovating
-```
+      NOW (LATE 2025 ➜ PRESENT)
+              ▼
+    ╔═══════════════════════════╗
+    ║  🔗 ChainAim              ║
+    ║  Backend Intern (Remote)  ║
+    ║  Backend Development      ║
+    ║  Platform Composition     ║
+    ╚═══════════════════════════╝
+              ▲
+              │
+    SUMMER 2026 (MAY 13 - JUN 04)
+              ▲
+    ╔═══════════════════════════╗
+    ║  💻 Flitzo (ZAZO)         ║
+    ║  Development Team         ║
+    ║  23 Working Days          ║
+    ║  Product Research         ║
+    ║  Requirements & UI/UX     ║
+    ║  Mentor: Pradeep          ║
+    ╚═══════════════════════════╝
+              ▲
+              │
+      (ONGOING PROJECTS)
+              │
+         🚀 AI/ML INNOVATION 🚀
+         ⛓️ BLOCKCHAIN SOLUTIONS ⛓️
+         🔬 IoT SYSTEMS 🔬
 
-</div>
-
----
-
-## 🎯 **FEATURED PROJECTS** ⭐
-
-<div align="center">
-
-### 🔥 **SENTICARE** 🔥
-```
-╔════════════════════════════════╗
-║  🏆 NATIONAL INNOVATION 2026  ║
-║  AI Scam Detection Platform    ║
-║  FastAPI • Flutter • Gemini    ║
-║  ✨ CHAMPION ✨               ║
-╚════════════════════════════════╝
-```
-
-### 🛡️ **MINE SENSE** 🛡️
-```
-╔════════════════════════════════╗
-║  📜 PATENTED INVENTION        ║
-║  IoT Safety Helmet System      ║
-║  Arduino • LoRa • Real-time    ║
-║  🔐 PROTECTED 🔐              ║
-╚════════════════════════════════╝
-```
-
-### 🚨 **AI TRAFFIC DETECTION** 🚨
-```
-╔════════════════════════════════╗
-║  💰 SPARK GRANT WINNER        ║
-║  YOLOv8 Computer Vision        ║
-║  Real-time Violation Detection ║
-║  🎓 FUNDED 🎓                 ║
-╚════════════════════════════════╝
-```
-
-### 🌊 **HYDRO HUB** 🌊
-```
-╔════════════════════════════════╗
-║  🌐 Coastal Risk Platform      ║
-║  React • FastAPI • Analytics   ║
-║  Full-Stack Innovation         ║
-║  📊 LIVE 📊                   ║
-╚════════════════════════════════╝
-```
-
-### ⛓️ **GREENCHAIN** ⛓️
-```
-╔════════════════════════════════╗
-║  🏅 SMART INDIA HACKATHON     ║
-║  Blockchain Data Erasure       ║
-║  Solidity • Smart Contracts    ║
-║  🔗 DECENTRALIZED 🔗          ║
-╚════════════════════════════════╝
 ```
 
 </div>
 
 ---
 
-## 💻 **TECH ARSENAL**
+## 🎯 **FEATURED PROJECTS SHOWCASE**
 
 <div align="center">
 
-### 🔧 **BACKEND STACK**
+### 🛡️ **SENTICARE** — Elderly Scam Protection
+
 ```
-    Python ⚡ FastAPI ⚡ Node.js
-    ↓
-    Building Scalable APIs
-    ↓
-    PostgreSQL • Supabase
+╔════════════════════════════════════════════════════╗
+║                                                    ║
+║  📱 Mobile Scam-Protection App                    ║
+║  👴👵 For Elderly Users                           ║
+║                                                    ║
+║  🔍 IPQualityScore Call Screening                 ║
+║  🤖 Google Gemini 1.5 Flash Analysis              ║
+║  📞 Twilio SMS + SMTP Alerts                      ║
+║  🎨 High-Contrast Red Alert UI                    ║
+║  🔊 Text-to-Speech TTS Support                    ║
+║                                                    ║
+║  📚 Stack: FastAPI | PostgreSQL | Flutter        ║
+║                                                    ║
+║  📅 Presented: National Innovation Hackathon 2026 ║
+║     Heritage Institute of Technology, Kolkata     ║
+║     July 17–19, 2026                              ║
+║     Certificate ID: AMH202600473                  ║
+║     Status: ✓ Participant                         ║
+║                                                    ║
+╚════════════════════════════════════════════════════╝
 ```
 
-### 🎨 **FRONTEND STACK**
+---
+
+### ⛏️ **MINE SENSE** — Patented Safety Helmet
+
 ```
-    React ✨ Next.js ✨ TypeScript
-    ↓
-    Crafting Beautiful UIs
-    ↓
-    Flutter • Tailwind CSS
+╔════════════════════════════════════════════════════╗
+║                                                    ║
+║  🔒 Patented IoT Safety System                    ║
+║  ⛏️ Mining Worker Protection                     ║
+║                                                    ║
+║  🌡️ Gas & Temperature Sensors                     ║
+║  📍 GPS Real-Time Tracking                        ║
+║  📡 LoRa-Based Instant Alerts                     ║
+║  ⚠️ Edge Device Compatibility                    ║
+║                                                    ║
+║  Patent Status: ✅ SECURED                        ║
+║                                                    ║
+╚════════════════════════════════════════════════════╝
 ```
 
-### ⚙️ **INFRASTRUCTURE**
+---
+
+### 🚨 **AI TRAFFIC VIOLATION DETECTION**
+
 ```
-    Docker 🐳 Git 🐙 Arduino 🤖
-    ↓
-    DevOps & Hardware
-    ↓
-    Linux • LoRa • Embedded Systems
+╔════════════════════════════════════════════════════╗
+║                                                    ║
+║  📹 YOLOv8 Computer Vision System                 ║
+║  🚓 Helmet/Seatbelt/Signal Violation Detection    ║
+║                                                    ║
+║  ✓ Edge-Device Compatible                         ║
+║  ✓ Real-Time Processing                           ║
+║  ✓ Deployment Ready                               ║
+║                                                    ║
+║  💰 Funded: CIT SPARK Grant Program              ║
+║  Status: ✅ GRANT APPROVED                        ║
+║                                                    ║
+╚════════════════════════════════════════════════════╝
 ```
 
-### 🔐 **BLOCKCHAIN**
+---
+
+### 🌊 **HYDRO HUB** — Coastal Disaster Prediction
+
 ```
-    Solidity ⛓️ Smart Contracts ⛓️ Web3
-    ↓
-    Decentralized Solutions
-    ↓
-    Protocol Development
+╔════════════════════════════════════════════════════╗
+║                                                    ║
+║  🌊 AI-Powered Risk Prediction                    ║
+║  🏘️ Village-Level Disaster Analysis               ║
+║                                                    ║
+║  📊 Stack: React.js | FastAPI                     ║
+║  🔬 ML-Driven Forecasting                         ║
+║  🗺️ Geolocation & Risk Mapping                    ║
+║                                                    ║
+╚════════════════════════════════════════════════════╝
+```
+
+---
+
+### ⛓️ **GREENCHAIN** — Secure IT Asset Recycling
+
+```
+╔════════════════════════════════════════════════════╗
+║                                                    ║
+║  ♻️ Blockchain Data Erasure Platform             ║
+║  🔐 IT Asset Recycling & Tracking                ║
+║                                                    ║
+║  🔒 High-Security Data Architecture               ║
+║  ⛓️ Blockchain-Based Verification                ║
+║                                                    ║
+║  📅 Presented: Smart India Hackathon 2025        ║
+║  Status: ✓ Participant                           ║
+║                                                    ║
+╚════════════════════════════════════════════════════╝
 ```
 
 </div>
 
 ---
 
-## 🏆 **ACHIEVEMENTS SHOWCASE**
+## 🏆 **VERIFIED ACHIEVEMENTS**
 
 <div align="center">
 
 ```
-    ╔═══════════════════════════════════════╗
-    ║       🎓 EDUCATION EXCELLENCE 🎓      ║
-    ╠═══════════════════════════════════════╣
-    ║  B.Tech AI & Data Science            ║
-    ║  Coimbatore Institute of Technology  ║
-    ║  CGPA: 9.0/10.0 ⭐⭐⭐⭐⭐         ║
-    ╚═══════════════════════════════════════╝
+╔════════════════════════════════════════════════════╗
+║          🎖️  COMPETITION WINS  🎖️               ║
+╠════════════════════════════════════════════════════╣
+║                                                    ║
+║  ✅ 3rd Prize — Cryptra Hackathon, CIT          ║
+║  ✅ 1st Prize — GPTthon Inter-College            ║
+║  ✅ Best Presenter — Smart India Hackathon 2025  ║
+║  ✅ Patent Holder — Mine Sense Safety Helmet     ║
+║                                                    ║
+╚════════════════════════════════════════════════════╝
 ```
 
-```
-    ╔═══════════════════════════════════════╗
-    ║      🥇 HACKATHON VICTORIES 🥇       ║
-    ╠═══════════════════════════════════════╣
-    ║  ✅ National Innovation Hackathon     ║
-    ║  ✅ Smart India Hackathon 2025       ║
-    ║  ✅ CIT SPARK Grant Recipient        ║
-    ║  ✅ Multiple Project Awards          ║
-    ╚═══════════════════════════════════════╝
-```
+---
 
 ```
-    ╔═══════════════════════════════════════╗
-    ║     💼 PROFESSIONAL MILESTONES 💼    ║
-    ╠═══════════════════════════════════════╣
-    ║  🔗 ChainAim - Blockchain Backend     ║
-    ║  💻 Flitzo/ZAZO - Full-Stack Dev     ║
-    ║  📱 15+ Features Shipped              ║
-    ║  🚀 App Store Publishing Lead        ║
-    ╚═══════════════════════════════════════╝
+╔════════════════════════════════════════════════════╗
+║      📍  HACKATHON PARTICIPATION  📍            ║
+╠════════════════════════════════════════════════════╣
+║                                                    ║
+║  🎯 National Innovation Hackathon 2026            ║
+║     (SentiCare — Scam Protection App)             ║
+║     Heritage Institute of Technology, Kolkata     ║
+║     July 17–19, 2026                              ║
+║     Status: ✓ Participant                         ║
+║                                                    ║
+╚════════════════════════════════════════════════════╝
 ```
 
 </div>
 
 ---
 
-## 🌟 **EXPERIENCE TIMELINE**
+## 🛠️ **TECHNICAL ARSENAL**
 
 <div align="center">
 
 ```
-┌─────────────────────────────────────────┐
-│  2025 - PRESENT                         │
-│  🔗 ChainAim                            │
-│  Backend Intern (Blockchain Platform)   │
-│  • Smart Contract Development           │
-│  • Platform Architecture                │
-│  • Performance Optimization             │
-└─────────────────────────────────────────┘
-           ↓
-┌─────────────────────────────────────────┐
-│  2024                                   │
-│  💻 Flitzo/ZAZO                         │
-│  Full-Stack Intern (23 Days Intensive)  │
-│  • Next.js + TypeScript                 │
-│  • Supabase Integration                 │
-│  • PRD Delivery                         │
-│  • 15-Feature Specification             │
-│  • App Store Roadmap                    │
-└─────────────────────────────────────────┘
-           ↓
-┌─────────────────────────────────────────┐
-│  ONGOING                                │
-│  🚀 Personal Projects                   │
-│  • AI/ML Innovation                     │
-│  • Blockchain Development               │
-│  • IoT Solutions                        │
-│  • Full-Stack Applications              │
-└─────────────────────────────────────────┘
+    ╔══════════════════════════════════════════════════╗
+    ║           💻 PROGRAMMING LANGUAGES 💻           ║
+    ╠══════════════════════════════════════════════════╣
+    ║                                                  ║
+    ║  ⚡ Python          🟨🟨🟨🟨🟨 [EXPERT]        ║
+    ║  ⚙️  Java            🟦🟦🟦🟦⬜ [ADVANCED]      ║
+    ║  🔧 C               🟦🟦🟦🟦⬜ [ADVANCED]      ║
+    ║  📘 TypeScript      🟦🟦🟦🟦⬜ [ADVANCED]      ║
+    ║                                                  ║
+    ╚══════════════════════════════════════════════════╝
+```
+
+```
+    ╔══════════════════════════════════════════════════╗
+    ║         🎨 FRONTEND & MOBILE FRAMEWORKS 🎨      ║
+    ╠══════════════════════════════════════════════════╣
+    ║                                                  ║
+    ║  ⚛️  React.js       🟦🟦🟦🟦⬜ [ADVANCED]      ║
+    ║  ▶️  Next.js        🟦🟦🟦⬜⬜ [PROFICIENT]    ║
+    ║  🏗️  Flutter        🟦🟦🟦⬜⬜ [PROFICIENT]    ║
+    ║  🎨 Figma          🟦🟦🟦🟦⬜ [ADVANCED]      ║
+    ║                                                  ║
+    ╚══════════════════════════════════════════════════╝
+```
+
+```
+    ╔══════════════════════════════════════════════════╗
+    ║         ⚙️ BACKEND & API DEVELOPMENT ⚙️        ║
+    ╠══════════════════════════════════════════════════╣
+    ║                                                  ║
+    ║  🚀 FastAPI        🟦🟦🟦🟦⬜ [ADVANCED]      ║
+    ║  🟩 Node.js        🟦🟦🟦⬜⬜ [PROFICIENT]    ║
+    ║  📡 REST APIs      🟦🟦🟦🟦⬜ [ADVANCED]      ║
+    ║                                                  ║
+    ╚══════════════════════════════════════════════════╝
+```
+
+```
+    ╔══════════════════════════════════════════════════╗
+    ║       🗄️ DATABASES & INFRASTRUCTURE 🗄️       ║
+    ╠═══════════════════════════════════���══════════════╣
+    ║                                                  ║
+    ║  🐘 PostgreSQL     🟦🟦🟦🟦⬜ [ADVANCED]      ║
+    ║  ☁️ Supabase       🟦🟦🟦⬜⬜ [PROFICIENT]    ║
+    ║  🐳 Docker         🟦🟦🟦⬜⬜ [PROFICIENT]    ║
+    ║  🧠 Git            🟦🟦🟦🟦⬜ [ADVANCED]      ║
+    ║                                                  ║
+    ╚══════════════════════════════════════════════════╝
+```
+
+```
+    ╔══════════════════════════════════════════════════╗
+    ║      🔗 EMERGING TECH & SPECIALIZATIONS 🔗     ║
+    ╠══════════════════════════════════════════════════╣
+    ║                                                  ║
+    ║  ⛓️ Blockchain      🟦🟦🟦⬜⬜ [GROWING]       ║
+    ║  🔬 IoT Systems    🟦🟦🟦🟦⬜ [ADVANCED]      ║
+    ║  📡 LoRa           🟦🟦🟦⬜⬜ [PROFICIENT]    ║
+    ║  🤖 Arduino        🟦🟦🟦⬜⬜ [PROFICIENT]    ║
+    ║  🎯 YOLOv8/CV      🟦🟦🟦⬜⬜ [PROFICIENT]    ║
+    ║  🧠 Google Gemini  🟦🟦🟦⬜⬜ [PROFICIENT]    ║
+    ║                                                  ║
+    ╚══════════════════════════════════════════════════╝
 ```
 
 </div>
 
 ---
 
-## 🎯 **QUICK STATS**
+## 📊 **INTERNSHIP BREAKDOWN: FLITZO (ZAZO)**
 
 <div align="center">
 
 ```
-┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
-┃  📊 BY THE NUMBERS                    ┃
-┣━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┫
-┃  5️⃣  Major Projects Built             ┃
-┃  2️⃣  Hackathon Wins                   ┃
-┃  1️⃣  Patent (Mine Sense)              ┃
-┃  🏆 Multiple Grants & Awards         ┃
-┃  ♾️  Infinite Passion for Coding      ┃
-┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃  📋 PROJECT SCOPE & DELIVERABLES              ┃
+┣━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┫
+┃                                                ┃
+┃  📅 Duration: 13 May – 4 June 2026            ┃
+┃  ⏰ 23 Working Days                           ┃
+┃  👨‍💼 Mentor: Pradeep                          ┃
+┃  🏢 Team: Development                         ┃
+┃                                                ┃
+┣━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┫
+┃  🎯 DELIVERABLES COMPLETED:                   ┃
+┃                                                ┃
+┃  ✅ App Publishing & Approval Report           ┃
+┃     ├─ Google Play Submission Guide           ┃
+┃     ├─ Apple App Store Requirements           ┃
+┃     └─ 12-Tester / 14-Day Closed-Testing      ┃
+┃                                                ┃
+┃  ✅ 15-Feature Specification Document         ┃
+┃     ├─ Codebase File Mapping:                 ┃
+┃     │  • whatsapp.ts                          ┃
+┃     │  • guardians.ts                         ┃
+┃     │  • serverRateLimit.ts                   ┃
+┃     ├─ Build-Time Estimates                   ┃
+┃     └─ Priority Rankings                      ┃
+┃                                                ┃
+┃  ✅ Product Requirements Document (PRD)       ┃
+┃     └─ Full Product Strategy                  ┃
+┃                                                ┃
+┃  ✅ Figma UI Design Screens                   ┃
+┃     ├─ Homepage Concepts                      ┃
+┃     ├─ User Flows                             ┃
+┃     └─ Component Library                      ┃
+┃                                                ┃
+┣━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┫
+┃  📚 TECH STACK CONTEXT:                        ┃
+┃     Next.js • TypeScript • Supabase            ┃
+┃     (Company stack — research/design focused)  ┃
+┃                                                ┃
+┣━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┫
+┃  💡 SCOPE: Product Research, Requirements &    ┃
+┃           UI/UX Design (NOT production coding) ┃
+┃                                                ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
 ```
 
 </div>
 
 ---
 
-## 🚀 **POWER-UP: TECH SPECIALIZATIONS**
+## 🌟 **EDUCATIONAL EXCELLENCE**
 
 <div align="center">
 
-### ⚡ **LEVEL 1: CORE LANGUAGES**
 ```
-████████████████░░ Python
-████████████████░░ Java
-████████████████░░ C
-████████████████░░ TypeScript
-```
-
-### 🎮 **LEVEL 2: WEB DEVELOPMENT**
-```
-████████████████░░ React
-████████████████░░ Next.js
-████████████████░░ FastAPI
-████████████████░░ Node.js
-```
-
-### 🔬 **LEVEL 3: SPECIALIZATIONS**
-```
-████████████████░░ Blockchain/Solidity
-████████████████░░ AI/ML (YOLOv8, Gemini)
-████████████████░░ IoT (Arduino, LoRa)
-████████████████░░ Computer Vision
-```
-
-### 🏆 **LEVEL 4: MASTERY**
-```
-████████████████░░ Full-Stack Architecture
-████████████████░░ System Design
-████████████████░░ DevOps & Deployment
-████████████████░░ Innovation Leadership
+╔════════════════════════════════════════════════════╗
+║                                                    ║
+║  🎓 B.Tech AI & Data Science                      ║
+║     Coimbatore Institute of Technology (CIT)      ║
+║                                                    ║
+║  ✨ CGPA: 9.0 / 10.0 ⭐⭐⭐⭐⭐                    ║
+║                                                    ║
+║  📍 Year: 3rd Year (Current)                      ║
+║  🏠 Location: Coimbatore/Dindigul, Tamil Nadu    ║
+║                                                    ║
+╚════════════════════════════════════════════════════╝
 ```
 
 </div>
 
 ---
 
-## 📞 **GET IN TOUCH** 🔗
+## 🔗 **GET IN TOUCH**
 
 <div align="center">
 
 ```
-╔════════════════════════════════════════╗
-║         ⚡ CONTACT GATEWAY ⚡          ║
-╠════════════════════════════════════════╣
-║  📧 EMAIL                              ║
-║  harshinicat15@gmail.com               ║
-║  ↓ CLICK TO CONNECT                   ║
-║  [mailto:harshinicat15@gmail.com]      ║
-║                                        ║
-║  🔗 LINKEDIN                           ║
-║  /in/harshini-a-3102bb326             ║
-║  ↓ JOIN MY NETWORK                    ║
-║  [linkedin.com/in/harshini-a-3102bb326]║
-║                                        ║
-║  💻 GITHUB                             ║
-║  /harsh-15-2006                        ║
-║  ↓ EXPLORE MY CODE                    ║
-║  [github.com/harsh-15-2006]            ║
-╚════════════════════════════════════════╝
+╔════════════════════════════════════════════════════╗
+║          ⚡ CONNECT & COLLABORATE ⚡            ║
+╠════════════════════════════════════════════════════╣
+║                                                    ║
+║  📧 EMAIL                                         ║
+║  ┗━ harshinicat15@gmail.com                       ║
+║     [Click to email]                             ║
+║                                                    ║
+║  🔗 LINKEDIN                                      ║
+║  ┗━ linkedin.com/in/harshini-a-3102bb326        ║
+║     [Connect with me]                            ║
+║                                                    ║
+║  💻 GITHUB                                        ║
+║  ┗━ github.com/harsh-15-2006                    ║
+║     [Explore my code]                            ║
+║                                                    ║
+╚════════════════════════════════════════════════════╝
 ```
+
+**[📧 Email](mailto:harshinicat15@gmail.com) | [🔗 LinkedIn](https://linkedin.com/in/harshini-a-3102bb326) | [💻 GitHub](https://github.com/harsh-15-2006)**
 
 </div>
 
 ---
 
-## 🎨 **MISSION STATEMENT**
+## 🎬 **PROFILE STATUS INDICATOR**
 
 <div align="center">
 
 ```
-╔═════════════════════════════════════════════╗
-║                                             ║
-║   🔥 Building the Future with Code 🔥     ║
-║                                             ║
-║  • Innovating at Hackathons                ║
-║  • Shipping Production Systems             ║
-║  • Solving Real-World Problems             ║
-║  • Pushing Blockchain Boundaries           ║
-║  • Crafting AI-Powered Solutions           ║
-║                                             ║
-║   💡 Where Passion Meets Technology 💡    ║
-║                                             ║
-╚═════════════════════════════════════════════╝
+╔════════════════════════════════════════════════════╗
+║                                                    ║
+║  🟢 STATUS: ACTIVELY DEVELOPING                   ║
+║                                                    ║
+║  📈 Learning: Blockchain, Advanced AI/ML         ║
+║  🔨 Building: Production Systems & IoT           ║
+║  🎯 Goal: Backend Engineering Excellence         ║
+║                                                    ║
+║  💡 Open to: Collaborations & Opportunities      ║
+║                                                    ║
+║  Last Updated: September 2026                     ║
+║                                                    ║
+╚════════════════════════════════════════════════════╝
 ```
 
 </div>
@@ -340,28 +423,11 @@
 
 <div align="center">
 
-## ⭐ **THANKS FOR VISITING!** ⭐
+### 🚀 **Building the Future, One Line of Code at a Time** 🚀
 
 ```
-    ___________
-   /           \
-  /  WELCOME   \
-  \  ABOARD    /
-   \___________/
-        | |
-       /| |\
-      / | | \
-        | |
+    ✨ AI Student • Backend Developer • Full-Stack Aspiring ✨
+         Turning Ideas into Innovative Solutions
 ```
-
-**Let's build something amazing together! 🚀**
-
-*Last Updated: September 2026*
-
----
-
-![Animation](https://img.shields.io/badge/Profile%20Status-ACTIVE%20🟢-brightgreen?style=for-the-badge)
-![Stars](https://img.shields.io/badge/Passion%20Level-★★★★★-gold?style=for-the-badge)
-![Code](https://img.shields.io/badge/Code%20Quality-Expert-blue?style=for-the-badge)
 
 </div>
