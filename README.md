@@ -10,9 +10,9 @@
 
 ## 📍 About Me
 
-**B.Tech AI & Data Science** | Coimbatore Institute of Technology | CGPA: 9.0  
+**B.Tech AI & Data Science** | Coimbatore Institute of Technology   
 **Backend Intern** @ ChainAim *(remote, blockchain platform, late 2025–present)*  
-**Former Full-Stack Intern** @ Flitzo/ZAZO *(Next.js, TypeScript, Supabase)*
+**Former Full-Stack Intern** @ ZAZO *(Next.js, TypeScript, Supabase)*
 
 ---
 
