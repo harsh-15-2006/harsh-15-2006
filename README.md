@@ -1,82 +1,116 @@
 <div align="center">
-  
-![banner](https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:0066FF&height=280&text=Harshini&desc=AI%20%26%20Blockchain%20Engineer&descSize=18&descAlign=50&reversal=false&fontAlign=50&section=header&fontColor=ffffff&fontSize=50)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Third-year+B.Tech+AI+%26+Data+Science;Backend+Intern+at+ChainAim;Full-Stack+Developer;National+Innovation+Hackathon+Winner)](https://git.io/typing-svg)
+# 🚀 Harshini
+### AI & Blockchain Engineer
 
 </div>
 
 ---
 
-## 📍 About Me
+## 👤 About Me
 
-**B.Tech AI & Data Science** | Coimbatore Institute of Technology   
-**Backend Intern** @ ChainAim *(remote, blockchain platform, late 2025–present)*  
-**Former Full-Stack Intern** @ ZAZO *(Next.js, TypeScript, Supabase)*
+**B.Tech AI & Data Science** | Coimbatore Institute of Technology | **CGPA: 9.0**
+
+🔗 **Backend Intern** @ ChainAim *(Blockchain platform, remote, late 2025–present)*  
+💼 **Former Full-Stack Intern** @ Flitzo/ZAZO *(Next.js, TypeScript, Supabase)*
 
 ---
 
-## 🎯 Real Projects
+## 🎯 Real Projects & Achievements
 
-| Project | Role | Tech Stack | Status |
-|---------|------|-----------|--------|
-| **SentiCare** | Lead | FastAPI, Flutter, Gemini 1.5 Flash | 🏆 National Innovation Hackathon 2026 |
-| **Mine Sense** | Engineer | Arduino, LoRa, IoT | 🔒 Patented Safety Helmet |
-| **AI Traffic Violation Detection** | ML Engineer | YOLOv8, Computer Vision | 💰 CIT SPARK Grant |
-| **Hydro Hub** | Full-Stack | React, FastAPI, Data Analytics | 🌊 Coastal Risk Platform |
-| **GreenChain** | Blockchain Dev | Solidity, Smart Contracts | 🏅 Smart India Hackathon 2025 |
+### 🏆 **SentiCare**
+- **Role:** Lead Developer
+- **Tech:** FastAPI, Flutter, Gemini 1.5 Flash
+- **Achievement:** 🥇 National Innovation Hackathon 2026 Winner
+- **Impact:** AI-powered scam detection app with ML sentiment analysis
+
+### 🔒 **Mine Sense**
+- **Role:** Hardware Engineer
+- **Tech:** Arduino, LoRa, IoT
+- **Achievement:** 📜 Patented IoT Safety Helmet
+- **Impact:** Real-time mine safety monitoring system
+
+### 🚨 **AI Traffic Violation Detection**
+- **Role:** ML Engineer
+- **Tech:** YOLOv8, Computer Vision, Python
+- **Achievement:** 💰 CIT SPARK Grant Recipient
+- **Impact:** Real-time traffic law enforcement automation
+
+### 🌊 **Hydro Hub**
+- **Role:** Full-Stack Developer
+- **Tech:** React, FastAPI, Data Analytics, PostgreSQL
+- **Impact:** Coastal risk assessment & monitoring platform
+
+### ⛓️ **GreenChain**
+- **Role:** Blockchain Developer
+- **Tech:** Solidity, Smart Contracts, Web3
+- **Achievement:** 🥈 Smart India Hackathon 2025
+- **Impact:** Blockchain-based data erasure & compliance system
 
 ---
 
 ## 🛠️ Technical Stack
 
+### **Languages**
+```
+Python  •  Java  •  C  •  TypeScript  •  Solidity
+```
+
+### **Frontend & Mobile**
+```
+React.js  •  Next.js  •  Flutter  •  Tailwind CSS
+```
+
+### **Backend & Frameworks**
+```
+FastAPI  •  Node.js  •  Express  •  REST APIs
+```
+
+### **Databases & Storage**
+```
+PostgreSQL  •  Supabase  •  Firebase
+```
+
+### **Hardware & IoT**
+```
+Arduino  •  LoRa  •  Embedded Systems
+```
+
+### **DevOps & Tools**
+```
+Git  •  Docker  •  Linux  •  GitHub Actions
+```
+
+---
+
+## 📊 GitHub Stats & Contributions
+
+```
+🔥 Active Open Source Contributor
+🎯 Focused on Blockchain & AI/ML Projects
+💻 Full-Stack Development Experience
+🏆 National-Level Hackathon Winner
+```
+
+---
+
+## 🌐 Connect With Me
+
+### 📧 **Email**
+[harshinicat15@gmail.com](mailto:harshinicat15@gmail.com)
+
+### 🔗 **LinkedIn**
+[linkedin.com/in/harshini-a-3102bb326](https://linkedin.com/in/harshini-a-3102bb326)
+
+### 💻 **GitHub**
+[github.com/harsh-15-2006](https://github.com/harsh-15-2006)
+
+---
+
 <div align="center">
 
-**Languages:** Python • Java • C • TypeScript  
-**Frontend:** React • Next.js • Flutter  
-**Backend:** FastAPI • Node.js  
-**Databases:** PostgreSQL • Supabase  
-**Hardware:** Arduino • LoRa  
-**Tools:** Git • Linux • Docker
+### 🎓 Always Learning • Always Building • Always Innovating
 
----
-
-<img src="https://skillicons.dev/icons?i=python,java,c,typescript,react,nextjs,fastapi,flutter,postgres,arduino,git" alt="Tech Stack" />
+*Third-year AI & Data Science student pushing boundaries in Blockchain & ML*
 
 </div>
-
----
-
-## 🏆 Achievements
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=harsh-15-2006&theme=radical&row=1&column=4&no-bg=false&no-frame=true)](https://github.com/ryo-ma/github-profile-trophy)
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=harsh-15-2006&show_icons=true&theme=radical&count_private=true&hide_border=true&bg_color=0d1117&title_color=36BCF7&text_color=ffffff&cache_seconds=3600)](https://github.com/harsh-15-2006)
-
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=harsh-15-2006&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=36BCF7&text_color=ffffff&cache_seconds=3600)](https://github.com/harsh-15-2006)
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=harsh-15-2006&theme=radical&hide_border=true&background=0d1117&ring=36BCF7&fire=36BCF7&currStreakNum=ffffff&sideNums=ffffff)](https://github.com/harsh-15-2006)
-
-</div>
-
----
-
-<div align="center">
-
-## 📬 Get In Touch
-
-[![Email](https://img.shields.io/badge/Email-harshinicat15%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshinicat15@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-harshini--a--3102bb326-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/harshini-a-3102bb326)
-[![GitHub](https://img.shields.io/badge/GitHub-harsh--15--2006-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harsh-15-2006)
-
-</div>
-
----
-
-![Profile Views](https://komarev.com/ghpvc/?username=harsh-15-2006&color=36BCF7)
