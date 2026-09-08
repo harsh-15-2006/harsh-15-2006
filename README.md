@@ -1,116 +1,367 @@
+
+```
+     ███╗   ███╗███████╗███████╗████████╗███████╗
+     ████╗ ████║██╔════╝██╔════╝╚══██╔══╝██╔════╝
+     ██╔████╔██║█████╗  █████╗     ██║   █████╗  
+     ██║╚██╔╝██║██╔══╝  ██╔══╝     ██║   ██╔══╝  
+     ██║ ╚═╝ ██║███████╗███████╗   ██║   ███████╗
+     ╚═╝     ╚═╝╚══════╝╚══════╝   ╚═╝   ╚══════╝
+```
+
 <div align="center">
 
-# 🚀 Harshini
-### AI & Blockchain Engineer
+# 🚀 **HARSHINI** 🚀
+
+## *AI & Blockchain Engineer | Full-Stack Developer*
+
+---
+
+> ⚡ **LOADING PROFILE...** ⚡
+>
+> ```
+> [████████████████████] 100%
+> ```
 
 </div>
 
 ---
 
-## 👤 About Me
+## 🎬 **WELCOME TO MY DIGITAL PORTFOLIO**
 
-**B.Tech AI & Data Science** | Coimbatore Institute of Technology | **CGPA: 9.0**
+<div align="center">
 
-🔗 **Backend Intern** @ ChainAim *(Blockchain platform, remote, late 2025–present)*  
-💼 **Former Full-Stack Intern** @ Flitzo/ZAZO *(Next.js, TypeScript, Supabase)*
+### 📍 **LIVE STATUS**
+
+```
+🟢 ACTIVE DEVELOPER
+━━━━━━━━━━━━━━━━━━━━━━━
+⚙️  Backend Intern @ ChainAim
+🏆 National Hackathon Winner
+💡 Always Innovating
+```
+
+</div>
 
 ---
 
-## 🎯 Real Projects & Achievements
+## 🎯 **FEATURED PROJECTS** ⭐
 
-### 🏆 **SentiCare**
-- **Role:** Lead Developer
-- **Tech:** FastAPI, Flutter, Gemini 1.5 Flash
-- **Achievement:** 🥇 National Innovation Hackathon 2026 Winner
-- **Impact:** AI-powered scam detection app with ML sentiment analysis
+<div align="center">
 
-### 🔒 **Mine Sense**
-- **Role:** Hardware Engineer
-- **Tech:** Arduino, LoRa, IoT
-- **Achievement:** 📜 Patented IoT Safety Helmet
-- **Impact:** Real-time mine safety monitoring system
+### 🔥 **SENTICARE** 🔥
+```
+╔════════════════════════════════╗
+║  🏆 NATIONAL INNOVATION 2026  ║
+║  AI Scam Detection Platform    ║
+║  FastAPI • Flutter • Gemini    ║
+║  ✨ CHAMPION ✨               ║
+╚════════════════════════════════╝
+```
 
-### 🚨 **AI Traffic Violation Detection**
-- **Role:** ML Engineer
-- **Tech:** YOLOv8, Computer Vision, Python
-- **Achievement:** 💰 CIT SPARK Grant Recipient
-- **Impact:** Real-time traffic law enforcement automation
+### 🛡️ **MINE SENSE** 🛡️
+```
+╔════════════════════════════════╗
+║  📜 PATENTED INVENTION        ║
+║  IoT Safety Helmet System      ║
+║  Arduino • LoRa • Real-time    ║
+║  🔐 PROTECTED 🔐              ║
+╚════════════════════════════════╝
+```
 
-### 🌊 **Hydro Hub**
-- **Role:** Full-Stack Developer
-- **Tech:** React, FastAPI, Data Analytics, PostgreSQL
-- **Impact:** Coastal risk assessment & monitoring platform
+### 🚨 **AI TRAFFIC DETECTION** 🚨
+```
+╔════════════════════════════════╗
+║  💰 SPARK GRANT WINNER        ║
+║  YOLOv8 Computer Vision        ║
+║  Real-time Violation Detection ║
+║  🎓 FUNDED 🎓                 ║
+╚════════════════════════════════╝
+```
 
-### ⛓️ **GreenChain**
-- **Role:** Blockchain Developer
-- **Tech:** Solidity, Smart Contracts, Web3
-- **Achievement:** 🥈 Smart India Hackathon 2025
-- **Impact:** Blockchain-based data erasure & compliance system
+### 🌊 **HYDRO HUB** 🌊
+```
+╔════════════════════════════════╗
+║  🌐 Coastal Risk Platform      ║
+║  React • FastAPI • Analytics   ║
+║  Full-Stack Innovation         ║
+║  📊 LIVE 📊                   ║
+╚════════════════════════════════╝
+```
+
+### ⛓️ **GREENCHAIN** ⛓️
+```
+╔════════════════════════════════╗
+║  🏅 SMART INDIA HACKATHON     ║
+║  Blockchain Data Erasure       ║
+║  Solidity • Smart Contracts    ║
+║  🔗 DECENTRALIZED 🔗          ║
+╚════════════════════════════════╝
+```
+
+</div>
 
 ---
 
-## 🛠️ Technical Stack
+## 💻 **TECH ARSENAL**
 
-### **Languages**
-```
-Python  •  Java  •  C  •  TypeScript  •  Solidity
-```
+<div align="center">
 
-### **Frontend & Mobile**
+### 🔧 **BACKEND STACK**
 ```
-React.js  •  Next.js  •  Flutter  •  Tailwind CSS
-```
-
-### **Backend & Frameworks**
-```
-FastAPI  •  Node.js  •  Express  •  REST APIs
+    Python ⚡ FastAPI ⚡ Node.js
+    ↓
+    Building Scalable APIs
+    ↓
+    PostgreSQL • Supabase
 ```
 
-### **Databases & Storage**
+### 🎨 **FRONTEND STACK**
 ```
-PostgreSQL  •  Supabase  •  Firebase
+    React ✨ Next.js ✨ TypeScript
+    ↓
+    Crafting Beautiful UIs
+    ↓
+    Flutter • Tailwind CSS
 ```
 
-### **Hardware & IoT**
+### ⚙️ **INFRASTRUCTURE**
 ```
-Arduino  •  LoRa  •  Embedded Systems
+    Docker 🐳 Git 🐙 Arduino 🤖
+    ↓
+    DevOps & Hardware
+    ↓
+    Linux • LoRa • Embedded Systems
 ```
 
-### **DevOps & Tools**
+### 🔐 **BLOCKCHAIN**
 ```
-Git  •  Docker  •  Linux  •  GitHub Actions
+    Solidity ⛓️ Smart Contracts ⛓️ Web3
+    ↓
+    Decentralized Solutions
+    ↓
+    Protocol Development
 ```
+
+</div>
 
 ---
 
-## 📊 GitHub Stats & Contributions
+## 🏆 **ACHIEVEMENTS SHOWCASE**
+
+<div align="center">
 
 ```
-🔥 Active Open Source Contributor
-🎯 Focused on Blockchain & AI/ML Projects
-💻 Full-Stack Development Experience
-🏆 National-Level Hackathon Winner
+    ╔═══════════════════════════════════════╗
+    ║       🎓 EDUCATION EXCELLENCE 🎓      ║
+    ╠═══════════════════════════════════════╣
+    ║  B.Tech AI & Data Science            ║
+    ║  Coimbatore Institute of Technology  ║
+    ║  CGPA: 9.0/10.0 ⭐⭐⭐⭐⭐         ║
+    ╚═══════════════════════════════════════╝
 ```
+
+```
+    ╔═══════════════════════════════════════╗
+    ║      🥇 HACKATHON VICTORIES 🥇       ║
+    ╠═══════════════════════════════════════╣
+    ║  ✅ National Innovation Hackathon     ║
+    ║  ✅ Smart India Hackathon 2025       ║
+    ║  ✅ CIT SPARK Grant Recipient        ║
+    ║  ✅ Multiple Project Awards          ║
+    ╚═══════════════════════════════════════╝
+```
+
+```
+    ╔═══════════════════════════════════════╗
+    ║     💼 PROFESSIONAL MILESTONES 💼    ║
+    ╠═══════════════════════════════════════╣
+    ║  🔗 ChainAim - Blockchain Backend     ║
+    ║  💻 Flitzo/ZAZO - Full-Stack Dev     ║
+    ║  📱 15+ Features Shipped              ║
+    ║  🚀 App Store Publishing Lead        ║
+    ╚═══════════════════════════════════════╝
+```
+
+</div>
 
 ---
 
-## 🌐 Connect With Me
+## 🌟 **EXPERIENCE TIMELINE**
 
-### 📧 **Email**
-[harshinicat15@gmail.com](mailto:harshinicat15@gmail.com)
+<div align="center">
 
-### 🔗 **LinkedIn**
-[linkedin.com/in/harshini-a-3102bb326](https://linkedin.com/in/harshini-a-3102bb326)
+```
+┌─────────────────────────────────────────┐
+│  2025 - PRESENT                         │
+│  🔗 ChainAim                            │
+│  Backend Intern (Blockchain Platform)   │
+│  • Smart Contract Development           │
+│  • Platform Architecture                │
+│  • Performance Optimization             │
+└─────────────────────────────────────────┘
+           ↓
+┌─────────────────────────────────────────┐
+│  2024                                   │
+│  💻 Flitzo/ZAZO                         │
+│  Full-Stack Intern (23 Days Intensive)  │
+│  • Next.js + TypeScript                 │
+│  • Supabase Integration                 │
+│  • PRD Delivery                         │
+│  • 15-Feature Specification             │
+│  • App Store Roadmap                    │
+└─────────────────────────────────────────┘
+           ↓
+┌─────────────────────────────────────────┐
+│  ONGOING                                │
+│  🚀 Personal Projects                   │
+│  • AI/ML Innovation                     │
+│  • Blockchain Development               │
+│  • IoT Solutions                        │
+│  • Full-Stack Applications              │
+└─────────────────────────────────────────┘
+```
 
-### 💻 **GitHub**
-[github.com/harsh-15-2006](https://github.com/harsh-15-2006)
+</div>
+
+---
+
+## 🎯 **QUICK STATS**
+
+<div align="center">
+
+```
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃  📊 BY THE NUMBERS                    ┃
+┣━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┫
+┃  5️⃣  Major Projects Built             ┃
+┃  2️⃣  Hackathon Wins                   ┃
+┃  1️⃣  Patent (Mine Sense)              ┃
+┃  🏆 Multiple Grants & Awards         ┃
+┃  ♾️  Infinite Passion for Coding      ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+```
+
+</div>
+
+---
+
+## 🚀 **POWER-UP: TECH SPECIALIZATIONS**
+
+<div align="center">
+
+### ⚡ **LEVEL 1: CORE LANGUAGES**
+```
+████████████████░░ Python
+████████████████░░ Java
+████████████████░░ C
+████████████████░░ TypeScript
+```
+
+### 🎮 **LEVEL 2: WEB DEVELOPMENT**
+```
+████████████████░░ React
+████████████████░░ Next.js
+████████████████░░ FastAPI
+████████████████░░ Node.js
+```
+
+### 🔬 **LEVEL 3: SPECIALIZATIONS**
+```
+████████████████░░ Blockchain/Solidity
+████████████████░░ AI/ML (YOLOv8, Gemini)
+████████████████░░ IoT (Arduino, LoRa)
+████████████████░░ Computer Vision
+```
+
+### 🏆 **LEVEL 4: MASTERY**
+```
+████████████████░░ Full-Stack Architecture
+████████████████░░ System Design
+████████████████░░ DevOps & Deployment
+████████████████░░ Innovation Leadership
+```
+
+</div>
+
+---
+
+## 📞 **GET IN TOUCH** 🔗
+
+<div align="center">
+
+```
+╔════════════════════════════════════════╗
+║         ⚡ CONTACT GATEWAY ⚡          ║
+╠════════════════════════════════════════╣
+║  📧 EMAIL                              ║
+║  harshinicat15@gmail.com               ║
+║  ↓ CLICK TO CONNECT                   ║
+║  [mailto:harshinicat15@gmail.com]      ║
+║                                        ║
+║  🔗 LINKEDIN                           ║
+║  /in/harshini-a-3102bb326             ║
+║  ↓ JOIN MY NETWORK                    ║
+║  [linkedin.com/in/harshini-a-3102bb326]║
+║                                        ║
+║  💻 GITHUB                             ║
+║  /harsh-15-2006                        ║
+║  ↓ EXPLORE MY CODE                    ║
+║  [github.com/harsh-15-2006]            ║
+╚════════════════════════════════════════╝
+```
+
+</div>
+
+---
+
+## 🎨 **MISSION STATEMENT**
+
+<div align="center">
+
+```
+╔═════════════════════════════════════════════╗
+║                                             ║
+║   🔥 Building the Future with Code 🔥     ║
+║                                             ║
+║  • Innovating at Hackathons                ║
+║  • Shipping Production Systems             ║
+║  • Solving Real-World Problems             ║
+║  • Pushing Blockchain Boundaries           ║
+║  • Crafting AI-Powered Solutions           ║
+║                                             ║
+║   💡 Where Passion Meets Technology 💡    ║
+║                                             ║
+╚═════════════════════════════════════════════╝
+```
+
+</div>
 
 ---
 
 <div align="center">
 
-### 🎓 Always Learning • Always Building • Always Innovating
+## ⭐ **THANKS FOR VISITING!** ⭐
 
-*Third-year AI & Data Science student pushing boundaries in Blockchain & ML*
+```
+    ___________
+   /           \
+  /  WELCOME   \
+  \  ABOARD    /
+   \___________/
+        | |
+       /| |\
+      / | | \
+        | |
+```
+
+**Let's build something amazing together! 🚀**
+
+*Last Updated: September 2026*
+
+---
+
+![Animation](https://img.shields.io/badge/Profile%20Status-ACTIVE%20🟢-brightgreen?style=for-the-badge)
+![Stars](https://img.shields.io/badge/Passion%20Level-★★★★★-gold?style=for-the-badge)
+![Code](https://img.shields.io/badge/Code%20Quality-Expert-blue?style=for-the-badge)
 
 </div>
