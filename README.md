@@ -1,164 +1,68 @@
-<!-- Animated Header -->
 <div align="center">
   
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=🚀+Blockchain+Backend+Developer;🤖+AI+%26+ML+Enthusiast;🔗+Web3+Builder;💡+Innovation+Seeker)](https://git.io/typing-svg)
+![banner](https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:0066FF&height=300&text=Harshini&desc=AI%20%26%20Blockchain%20Engineer&descSize=20&descAlign=50&reversal=false&fontAlign=50&section=header&fontColor=ffffff)
 
----
-
-### 👋 Welcome to my Digital Space
-
-**AI Student** | **Blockchain Backend Intern @ ChainAim** | **Full-Stack Developer**
-
-<img src="https://img.shields.io/badge/Location-India-informational?style=flat&color=36BCF7" alt="Location"/>
-<img src="https://img.shields.io/badge/Focus-Blockchain%20%26%20AI-blue?style=flat&color=36BCF7" alt="Focus"/>
-<img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-brightgreen?style=flat" alt="Status"/>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Third-year+B.Tech+AI+%26+Data+Science;Backend+Intern+at+ChainAim;Full-Stack+Developer;National+Innovation+Hackathon+Winner)](https://git.io/typing-svg)
 
 </div>
 
 ---
 
-## 🔭 Currently Working On
+## 📍 About Me
 
-```
-📌 Blockchain Backend Systems @ ChainAim
-   ├─ Smart Contract Integration
-   ├─ Web3 Infrastructure
-   └─ Performance Optimization
-
-🌱 Expanding Knowledge
-   ├─ Docker & Kubernetes
-   ├─ DevOps Workflows
-   ├─ Microservices Architecture
-   └─ Advanced AI/ML Patterns
-
-💼 Past Experience
-   └─ Full-Stack Development @ Flitzo
-      ├─ Next.js & React
-      ├─ Supabase Database
-      └─ TypeScript Ecosystem
-```
+**B.Tech AI & Data Science** | Coimbatore Institute of Technology | CGPA: 9.0  
+**Backend Intern** @ ChainAim *(remote, blockchain platform, late 2025–present)*  
+**Former Full-Stack Intern** @ Flitzo/ZAZO *(Next.js, TypeScript, Supabase)*
 
 ---
 
-## 🛠️ Tech Stack & Skills
+## 🎯 Real Projects
 
-### 🎯 Core Technologies
+| Project | Role | Tech Stack | Status |
+|---------|------|-----------|--------|
+| **SentiCare** | Lead | FastAPI, Flutter, Gemini 1.5 Flash | 🏆 National Innovation Hackathon 2026 |
+| **Mine Sense** | Engineer | Arduino, LoRa, IoT | 🔒 Patented Safety Helmet |
+| **AI Traffic Violation Detection** | ML Engineer | YOLOv8, Computer Vision | 💰 CIT SPARK Grant |
+| **Hydro Hub** | Full-Stack | React, FastAPI, Data Analytics | 🌊 Coastal Risk Platform |
+| **GreenChain** | Blockchain Dev | Solidity, Smart Contracts | 🏅 Smart India Hackathon 2025 |
 
-```
-┌─ Backend
-│  ├─ Python • Blockchain • Smart Contracts
-│  ├─ Node.js • Express • REST APIs
-│  └─ Docker • Kubernetes
-│
-├─ Frontend
-│  ├─ Next.js • React • TypeScript
-│  ├─ Tailwind CSS • Responsive Design
-│  └─ UI/UX Focus
-│
-└─ Infrastructure
-   ├─ Docker & Containerization
-   ├─ Supabase • PostgreSQL
-   └─ DevOps Best Practices
-```
+---
 
-### 💻 Technology Badges
+## 🛠️ Technical Stack
 
 <div align="center">
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+![Python](https://skillicons.dev/icons?i=python)
+![Java](https://skillicons.dev/icons?i=java)
+![C](https://skillicons.dev/icons?i=c)
+![React](https://skillicons.dev/icons?i=react)
+![NextJS](https://skillicons.dev/icons?i=nextjs)
+![TypeScript](https://skillicons.dev/icons?i=typescript)
+![FastAPI](https://skillicons.dev/icons?i=fastapi)
+![Flutter](https://skillicons.dev/icons?i=flutter)
+![PostgreSQL](https://skillicons.dev/icons?i=postgres)
+![Arduino](https://skillicons.dev/icons?i=arduino)
+![Git](https://skillicons.dev/icons?i=git)
 
 </div>
 
 ---
 
-## 📊 GitHub Analytics & Achievements
+## 🏆 Achievements
 
-<div align="center">
-
-### 📈 My Journey
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=harsh-15-2006&show_icons=true&theme=radical&count_private=true&line_height=27&card_width=400)
-
-### 🔥 Contribution Streak
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=harsh-15-2006&theme=radical&ring=36BCF7&fire=36BCF7&currStreakNum=36BCF7)
-
-### 💬 Most Used Languages
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=harsh-15-2006&layout=compact&theme=radical&card_width=400)
-
-</div>
+[![trophy](https://github-profile-trophy.vercel.app/?username=harsh-15-2006&theme=radical&row=1&column=4&no-bg=false&no-frame=true)](https://github.com/ryo-ma/github-profile-trophy)
 
 ---
 
-## 🎮 Interactive Contributions
+## 📈 Activity & Performance
+
+[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=harsh-15-2006&bg_color=0d1117&color=36bcf7&line=36bcf7&point=ffffff&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 <div align="center">
 
-### 📱 Contribution Activity
+![Stats](https://github-readme-stats.vercel.app/api?username=harsh-15-2006&show_icons=true&theme=radical&count_private=true&hide_border=true&bg_color=0d1117&title_color=36BCF7&text_color=ffffff)
 
-![Snake animation](https://raw.githubusercontent.com/harsh-15-2006/harsh-15-2006/output/dist/github-contribution-grid-snake-dark.svg)
-
-> *This snake eats your GitHub contributions! 🐍*
-
-</div>
-
----
-
-## 🌟 Highlights & Projects
-
-<div align="center">
-
-| 🎯 | Category | Details |
-|---|---|---|
-| 🚀 | **Current Focus** | Blockchain Backend Development & Web3 Solutions |
-| 🎓 | **Learning** | Advanced DevOps, Kubernetes, Microservices |
-| 💡 | **Passion** | Building scalable, secure, and innovative solutions |
-| 🤝 | **Open For** | Collaborations, Open Source, Internships |
-
-</div>
-
----
-
-## 🔗 Connect & Collaborate
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshini-a-tech/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harsh-15-2006)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@example.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://your-portfolio.com)
-
-### 💬 Let's Talk About:
-- Blockchain & Web3 Development
-- AI/ML Applications
-- Full-Stack Development
-- Open Source Contributions
-- Tech Innovation & Ideas
-
-</div>
-
----
-
-## ⚡ Quick Stats
-
-<div align="center">
-
-![Profile Views](https://komarev.com/ghpvc/?username=harsh-15-2006&color=36BCF7&style=flat-square)
-
-**Last Updated:** September 2026  
-**Timezone:** IST (UTC+5:30)  
-**Status:** 🟢 Open to Opportunities
+![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=harsh-15-2006&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=36BCF7&text_color=ffffff)
 
 </div>
 
@@ -166,8 +70,14 @@
 
 <div align="center">
 
-### 🎨 Made with ❤️ | Always Learning, Always Building
+## 📬 Contact
 
-*"Code is poetry written in a language machines understand"* 💻✨
+[![Email](https://img.shields.io/badge/Email-harshinicat15%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:harshinicat15@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-harshini--a--3102bb326-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/harshini-a-3102bb326)
+[![GitHub](https://img.shields.io/badge/GitHub-harsh--15--2006-181717?style=flat&logo=github&logoColor=white)](https://github.com/harsh-15-2006)
 
 </div>
+
+---
+
+![Profile Views](https://komarev.com/ghpvc/?username=harsh-15-2006&color=36BCF7)
