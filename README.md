@@ -1,31 +1,50 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:1F2A44&height=200&section=header&text=Harshini%20A&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20%26%20Data%20Science%20%7C%20Full-Stack%20%2B%20IoT%20Developer&descAlignY=55&descSize=18" width="100%"/>
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Backend+Intern+%40+ChainAim;Building+with+FastAPI%2C+Flutter+%26+React;Patent+Holder+%E2%80%94+Mine+Sense+Smart+Helmet;Always+shipping+something+new" alt="Typing SVG" />
-</a>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:1F2A44&height=200&section=header&text=Harshini%20A&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20%26%20Data%20Science%20%7C%20Software%20Engineering%20%7C%20Applied%20AI&descAlignY=55&descSize=17" width="100%"/>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:36BCF7,100:1F2A44&height=3&width=100%25" width="100%"/>
+---
 
-## About
+## 👩‍💻 About Me
 
-Third-year B.Tech student in AI & Data Science (CGPA 9.0) at Coimbatore Institute of Technology. I build across full-stack web, IoT hardware, computer vision, and blockchain — six hackathon projects and two internships so far, including a patented IoT safety device and an LLM-powered mobile safety app.
+I'm a third-year B.Tech student in **Artificial Intelligence and Data Science at Coimbatore Institute of Technology**, with a **CGPA of 9.14**.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:36BCF7,100:1F2A44&height=3&width=100%25" width="100%"/>
+I enjoy building practical solutions across backend development, applied AI, computer vision, IoT and blockchain, mostly through hackathons and prototypes.
 
-## Currently
+- 🌱 Exploring Docker, Kubernetes and DevOps workflows
+- 🎯 Preparing for Software Development Engineer and AI/ML opportunities
 
-- 🔗 **Backend Intern @ ChainAim** (remote) — backend development & platform composition
-- 🎓 Third-year AI & Data Science student, CIT Coimbatore
-- 🌱 Expanding into Docker, Kubernetes, and DevOps workflows
-- 💻 Previously: research, UI/UX design & documentation internship @ Flitzo (ZAZO Pvt Ltd)
+---
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:36BCF7,100:1F2A44&height=3&width=100%25" width="100%"/>
+## 💡 Featured Projects
 
-## Tech Stack
+| Project | Description | Technologies |
+|---|---|---|
+| **[J.A.R.V.I.S. – Carbon Intelligence](https://github.com/harsh-15-2006/jarvis-carbon-intelligence)** | Industrial carbon intelligence platform that generates budget-constrained decarbonization plans. Top 10 with a Special Mention at the KPR Hackathon. | FastAPI, React, Google OR-Tools |
+| **[SentiCare](https://github.com/harsh-15-2006/senticare)** | Mobile scam-protection app for elderly users, combining suspicious-call screening, AI audio analysis and family alerts. Presented at National Innovation Hackathon 2026. | FastAPI, PostgreSQL, Flutter, Gemini |
+| **Mine Sense** | Smart safety helmet for mining workers with gas detection, temperature monitoring, GPS and LoRa-based emergency alerts. | Arduino, LoRa, GPS, Sensors |
+| **[Hydro Hub](https://github.com/harsh-15-2006/hydro-hub)** | Dashboard that scores village-level disaster risk in coastal communities from environmental and settlement data. | React.js, FastAPI, Python |
+| **[GreenChain](https://github.com/harsh-15-2006/secure-erase-greenchain)** | Blockchain-based platform for secure IT asset recycling and verifiable data erasure. Presented at Smart India Hackathon 2025. | Python, Blockchain |
+
+---
+
+## 💼 Experience
+
+### Backend Intern — ChainAim
+**Remote**
+
+- Worked on proof composition: combining the individual proofs in the codebase into a single verified proof.
+
+### Developer Intern — Flitzo (ZAZO Pvt. Ltd.)
+**Coimbatore · 15 days**
+
+- Designed website screens and researched product features that needed improvement.
+- Contributed in a small way to mobile development for the product.
+
+---
+
+## 🛠️ Skills
 
 <div align="center">
 
@@ -33,61 +52,60 @@ Third-year B.Tech student in AI & Data Science (CGPA 9.0) at Coimbatore Institut
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:36BCF7,100:1F2A44&height=3&width=100%25" width="100%"/>
+- **Programming:** Java, Python, C
+- **Software Development:** React, Next.js, TypeScript, FastAPI
+- **Mobile Development:** Flutter
+- **Databases:** PostgreSQL, Supabase
+- **AI & Computer Vision:** YOLOv8, Applied AI, Generative AI
+- **IoT:** Arduino, LoRa
+- **Tools:** Git, GitHub, Figma
 
-## Featured Projects
+---
 
-| Project | What it does | Stack |
-|---|---|---|
-| **[SentiCare](https://github.com/harsh-15-2006/FIRST_API)** | Mobile scam-protection app for the elderly — screens calls via IPQualityScore, analyzes audio with Gemini 1.5 Flash, alerts family via Twilio/SMTP. Presented at National Innovation Hackathon 2026. | FastAPI, PostgreSQL, Flutter, Gemini 1.5 Flash |
-| **Mine Sense** | Patented IoT safety helmet for mining workers — gas, temperature & GPS sensors with LoRa-based real-time emergency alerts. | Arduino, LoRa, GPS |
-| **AI Traffic Violation Detection** | YOLOv8 computer vision system for helmet/seatbelt/signal violation detection, edge-device compatible. Funded under CIT SPARK Grant. | YOLOv8, Computer Vision |
-| **Hydro Hub** | AI-powered platform predicting village-level coastal disaster risk from environmental & settlement data. | React.js, FastAPI |
-| **[GreenChain](https://github.com/harsh-15-2006/secure-erase-greenchain)** | Blockchain-based platform for secure IT asset recycling and verifiable data erasure. Presented at SIH 2025. | Python, Blockchain |
+## 🏆 Achievements & Recognition
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:36BCF7,100:1F2A44&height=3&width=100%25" width="100%"/>
+- 🏅 **Top 10 + Special Mention** — KPR Hackathon, J.A.R.V.I.S.
+- 🥇 **1st Prize** — GPTthon Inter-College Competition, CIT
+- 🥉 **3rd Prize** — Cryptra Hackathon, Hydro Hub
+- 🎤 **Best Presenter Recognition** — Smart India Hackathon 2025
+- 💡 **Selected under CIT SPARK Grant Program** — AI Traffic Violation Detection System
+- 📜 **Co-inventor, Published Patent Application** — Mine Sense Smart Safety Helmet (Indian Application No. 202541128418, published Jan 2026)
+- 🏅 Participant — National Innovation Hackathon 2026
 
-## Achievements
+---
 
-- 📜 Patent Holder — Mine Sense Smart Safety Helmet System
-- 🥉 3rd Prize — Cryptra Hackathon, CIT
-- 🥇 1st Prize — GPTthon Inter-College Competition, CIT
-- 🎤 Winner, Best Presenter — Smart India Hackathon 2025
-- 🏅 Participant — National Innovation Hackathon 2026 (AMIEE & CMAOI Associations)
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:36BCF7,100:1F2A44&height=3&width=100%25" width="100%"/>
-
-## GitHub Analytics
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=harsh-15-2006&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=harsh-15-2006&show_icons=true&theme=tokyonight&hide_border=true" />
+
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harsh-15-2006&layout=compact&theme=tokyonight&hide_border=true" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=harsh-15-2006&theme=tokyonight&hide_border=true" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=harsh-15-2006&theme=tokyo-night&hide_border=true" width="100%"/>
-
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:36BCF7,100:1F2A44&height=3&width=100%25" width="100%"/>
+---
 
-## Contribution Snake
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/harsh-15-2006/harsh-15-2006/output/dist/github-contribution-grid-snake-dark.svg" width="100%"/>
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:36BCF7,100:1F2A44&height=3&width=100%25" width="100%"/>
-
-## Connect
+## 🤝 Connect With Me
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshini-a-3102bb326)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshinicat15@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harsh-15-2006)
+<a href="https://www.linkedin.com/in/harshini-a-3102bb326">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:harshinicat15@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/harsh-15-2006">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </div>
+
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F2A44,100:36BCF7&height=100&section=footer" width="100%"/>
+
+</div>
