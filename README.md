@@ -2,9 +2,13 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:1F2A44&height=200&section=header&text=Harshini%20A&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20%26%20Data%20Science%20%7C%20Software%20Engineering%20%7C%20Applied%20AI&descAlignY=55&descSize=17" width="100%"/>
 
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=21&pause=1200&color=36BCF7&center=true&vCenter=true&width=650&lines=Third-Year+AI+%26+Data+Science+Student;Backend+Intern+%40+ChainAim;Building+with+Java%2C+Python%2C+FastAPI+%26+React;Exploring+Applied+AI%2C+IoT+%26+Software+Engineering" alt="Typing SVG"/>
+</a>
+
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:36BCF7,100:1F2A44&height=3" width="100%"/>
 
 ## 👩‍💻 About Me
 
@@ -15,7 +19,7 @@ I enjoy building practical solutions across backend development, applied AI, com
 - 🌱 Exploring Docker, Kubernetes and DevOps workflows
 - 🎯 Preparing for Software Development Engineer and AI/ML opportunities
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:36BCF7,100:1F2A44&height=3" width="100%"/>
 
 ## 💡 Featured Projects
 
@@ -27,7 +31,7 @@ I enjoy building practical solutions across backend development, applied AI, com
 | **[Hydro Hub](https://github.com/harsh-15-2006/hydro-hub)** | Dashboard that scores village-level disaster risk in coastal communities from environmental and settlement data. | React.js, FastAPI, Python |
 | **[GreenChain](https://github.com/harsh-15-2006/secure-erase-greenchain)** | Blockchain-based platform for secure IT asset recycling and verifiable data erasure. Presented at Smart India Hackathon 2025. | Python, Blockchain |
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:36BCF7,100:1F2A44&height=3" width="100%"/>
 
 ## 💼 Experience
 
@@ -42,7 +46,7 @@ I enjoy building practical solutions across backend development, applied AI, com
 - Designed website screens and researched product features that needed improvement.
 - Contributed in a small way to mobile development for the product.
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:36BCF7,100:1F2A44&height=3" width="100%"/>
 
 ## 🛠️ Skills
 
@@ -60,7 +64,7 @@ I enjoy building practical solutions across backend development, applied AI, com
 - **IoT:** Arduino, LoRa
 - **Tools:** Git, GitHub, Figma
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:36BCF7,100:1F2A44&height=3" width="100%"/>
 
 ## 🏆 Achievements & Recognition
 
@@ -72,19 +76,27 @@ I enjoy building practical solutions across backend development, applied AI, com
 - 📜 **Co-inventor, Published Patent Application** — Mine Sense Smart Safety Helmet (Indian Application No. 202541128418, published Jan 2026)
 - 🏅 Participant — National Innovation Hackathon 2026
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:36BCF7,100:1F2A44&height=3" width="100%"/>
 
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=harsh-15-2006&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harsh-15-2006&layout=compact&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com/?user=harsh-15-2006&theme=tokyonight&hide_border=true" />
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:36BCF7,100:1F2A44&height=3" width="100%"/>
+
+## 🐍 Contribution Graph
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/harsh-15-2006/harsh-15-2006/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:36BCF7,100:1F2A44&height=3" width="100%"/>
 
 ## 🤝 Connect With Me
 
