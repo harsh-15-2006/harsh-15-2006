@@ -1,10 +1,10 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:36BCF7,100:1F2A44&amp;height=200&amp;section=header&amp;text=Harshini%20A&amp;fontSize=60&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=35&amp;desc=AI%20%26%20Data%20Science%20%7C%20Software%20Engineering%20%7C%20Applied%20AI&amp;descAlignY=55&amp;descSize=17" alt="Harshini A profile banner" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:36BCF7,100:1F2A44&amp;height=200&amp;section=header&amp;text=Harshini%20A&amp;fontSize=60&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=35&amp;desc=AI%20and%20Data%20Science%20%7C%20Software%20Engineering%20%7C%20Applied%20AI&amp;descAlignY=55&amp;descSize=17" width="100%" alt="Harshini A Header"/>
 
 <a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=21&amp;pause=1200&amp;color=36BCF7&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Third-Year+AI+%26+Data+Science+Student;Backend+Intern+%40+ChainAim;Building+with+Java%2C+Python%2C+FastAPI+%26+React;Exploring+Applied+AI%2C+IoT+%26+Software+Engineering" alt="Animated introduction"/>
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=21&amp;pause=1200&amp;color=36BCF7&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Third-Year+AI+and+Data+Science+Student;Backend+Intern+at+ChainAim;Building+with+Java%2C+Python%2C+FastAPI+and+React;Exploring+Applied+AI%2C+IoT+and+Software+Engineering" alt="Typing SVG"/>
 </a>
 
 </div>
@@ -20,8 +20,8 @@ I enjoy building practical technology solutions across backend development, appl
 I'm particularly interested in solving real-world problems through reliable software systems and intelligent applications.
 
 - 🎓 B.Tech Artificial Intelligence and Data Science | CIT
-- 🌱 Currently exploring Docker, Kubernetes and DevOps workflows
-- 🎯 Interested in Software Development Engineering and AI/ML opportunities
+- 🌱 Exploring Docker, Kubernetes and DevOps workflows
+- 🎯 Preparing for Software Development Engineer and AI/ML opportunities
 
 ---
 
@@ -33,7 +33,7 @@ Industrial carbon intelligence platform that generates budget-constrained decarb
 
 **Technologies:** FastAPI, React, Google OR-Tools.
 
-🏅 Top 10 + Special Mention — KPR Hackathon.
+🏅 **Top 10 + Special Mention** — KPR Hackathon.
 
 ### 2. [SentiCare – AI-Powered Scam Protection](https://github.com/harsh-15-2006/senticare)
 
@@ -57,7 +57,7 @@ Dashboard that scores village-level disaster risk in coastal communities using e
 
 **Technologies:** React.js, FastAPI, Python.
 
-🥉 3rd Prize — Cryptra Hackathon.
+🥉 **3rd Prize** — Cryptra Hackathon.
 
 ### 5. AI Traffic Violation Detection System
 
@@ -96,7 +96,7 @@ Blockchain-based platform for secure IT asset recycling and verifiable data eras
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,java,c,react,nextjs,typescript,fastapi,flutter,postgres,supabase,arduino,git,figma&amp;theme=dark" alt="Technology stack icons"/>
+<img src="https://skillicons.dev/icons?i=python,java,c,react,nextjs,typescript,fastapi,flutter,postgres,supabase,arduino,git,figma&amp;theme=dark" alt="Technical Skills"/>
 
 </div>
 
@@ -105,7 +105,7 @@ Blockchain-based platform for secure IT asset recycling and verifiable data eras
 - **Backend Development:** FastAPI
 - **Mobile Development:** Flutter
 - **Databases:** PostgreSQL, Supabase
-- **AI & Computer Vision:** YOLOv8, Applied AI, Generative AI
+- **AI and Computer Vision:** YOLOv8, Applied AI, Generative AI
 - **IoT:** Arduino, LoRa
 - **Tools:** Git, GitHub, Figma
 
@@ -113,15 +113,13 @@ Blockchain-based platform for secure IT asset recycling and verifiable data eras
 
 ---
 
-## 🏆 Achievements & Recognition
+## 🏆 Achievements and Recognition
 
 - 🏅 **Top 10 + Special Mention** — KPR Hackathon, J.A.R.V.I.S.
 - 🥇 **1st Prize** — GPTthon Inter-College Competition, CIT
 - 🥉 **3rd Prize** — Cryptra Hackathon, Hydro Hub
 - 🎤 **Best Presenter Recognition** — Smart India Hackathon 2025
-- 💡 **Selected under CIT SPARK Grant Program** — AI Traffic Violation Detection System
 - 📜 **Co-inventor, Published Patent Application** — Mine Sense Smart Safety Helmet, Indian Application No. 202541128418, published January 2026.
-- 🏅 **Participant** — National Innovation Hackathon 2026
 
 ---
 
@@ -129,23 +127,27 @@ Blockchain-based platform for secure IT asset recycling and verifiable data eras
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=harsh-15-2006&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=harsh-15-2006&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub Statistics"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harsh-15-2006&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Most used programming languages"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harsh-15-2006&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Top Languages"/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com/?user=harsh-15-2006&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub contribution streak"/>
+<img src="https://streak-stats.demolab.com/?user=harsh-15-2006&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub Streak"/>
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=harsh-15-2006&amp;theme=tokyo-night&amp;hide_border=true" width="100%" alt="Contribution Activity"/>
 
 </div>
 
 ---
 
-## 🐍 Contribution Graph
+## 🐍 Contribution Snake
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/harsh-15-2006/harsh-15-2006/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" width="100%"/>
+<img src="https://raw.githubusercontent.com/harsh-15-2006/harsh-15-2006/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
 
 </div>
 
@@ -171,6 +173,6 @@ Blockchain-based platform for secure IT asset recycling and verifiable data eras
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1F2A44,100:36BCF7&amp;height=100&amp;section=footer" alt="Footer banner" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1F2A44,100:36BCF7&amp;height=100&amp;section=footer" width="100%" alt="Footer Banner"/>
 
 </div>
